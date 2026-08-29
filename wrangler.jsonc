@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shahdtech-portfolio",
+  "compatibility_date": "2026-08-28",
+  "assets": {
+    "directory": ".",
+    "exclude": [
+      ".git/**",
+      ".gitignore",
+      "README.md",
+      "uploads/**",
+      ".image-slots.state.json",
+      ".thumbnail"
+    ]
+  }
+}
