@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+*.pem
+
+# Build output
+dist/
+build/
+node_modules/
+
+# Working material, not shipped
+uploads/
+
+# Local image-slot working files
+.image-slots.state.json
+.thumbnail
